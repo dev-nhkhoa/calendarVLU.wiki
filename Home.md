@@ -4,4 +4,4 @@ __**HƯỚNG DẪN TÍCH HỢP LỊCH TRÊN GGCALENDAR!**__
 
 * **B1:** Truy cập trang web _**[online.vlu.edu.vn](https://online.vlu.edu.vn/Login)**_ và đăng vào tài khoản của trường cấp cho bạn.
 * **B2:** Chọn từ đường dẫn _**"Tra cứu thông tin" -> "Lịch Học" -> "TKB Thứ - Tiết" -> "[In TKB]".**_
-![2023-02-28 17-51-47_1](https://user-images.githubusercontent.com/70632030/221884890-44a01480-4f41-4edf-9658-d5aefe1327ca.gif)
+* ![ADD lịch học](https://www.dropbox.com/s/6fr3bv7erk8ypov/add_lich_hoc.gif?dl=0)
