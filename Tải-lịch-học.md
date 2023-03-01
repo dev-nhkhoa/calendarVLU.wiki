@@ -1,8 +1,4 @@
-__**HƯỚNG DẪN TÍCH HỢP LỊCH TRÊN GGCALENDAR!**__
-
-
-
-> TẢI LỊCH HỌC - LỊCH THI TỪ TRANG WEB ONLINE.VLU.EDU.VN.
+> TẢI LỊCH HỌC TỪ TRANG WEB ONLINE.VLU.EDU.VN.
 
 * **BƯỚC 1 :** Truy cập trang web _**[online.vlu.edu.vn](https://online.vlu.edu.vn/Login)**_ và đăng vào tài khoản của trường cấp cho bạn.
 
