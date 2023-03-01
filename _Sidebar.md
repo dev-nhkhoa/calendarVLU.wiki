@@ -1,8 +1,6 @@
-* Trang chủ
+* [Home](https://github.com/Anhkh0aaa/calendarVLU/wiki)
   * [Tải lịch học](https://github.com/Anhkh0aaa/calendarVLU/wiki/T%E1%BA%A3i-l%E1%BB%8Bch-h%E1%BB%8Dc)
   * [Tải lịch thi](https://github.com/Anhkh0aaa/calendarVLU/wiki/T%E1%BA%A2I-L%E1%BB%8ACH-THI)
-* Upload lịch
-  * Messenger
-* Thêm lịch vào google calendar
-  * Thêm lịch học
-  * Thêm lịch thi
+* [Upload lịch](https://github.com/Anhkh0aaa/calendarVLU/wiki/Messenger)
+* [Thêm lịch học vào Google Calendar ](https://github.com/Anhkh0aaa/calendarVLU/wiki/Th%C3%AAm-l%E1%BB%8Bch-h%E1%BB%8Dc)
+* [Thêm lịch thi vào Google Calendar](https://github.com/Anhkh0aaa/calendarVLU/wiki/Th%C3%AAm-l%E1%BB%8Bch-thi)
